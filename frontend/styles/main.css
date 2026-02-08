@@ -1,0 +1,30 @@
+/* styles/main.css: Estilos personalizados para la app, sobreescribiendo Bootstrap si es necesario */
+
+body {
+  background-color: #f8f9fa;
+}
+
+h2 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+.btn-success, .btn-primary, .btn-secondary, .btn-danger, .btn-dark {
+  min-width: 100px;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.alert {
+  font-size: 1rem;
+}
+
+.form-label {
+  font-weight: 500;
+}
